@@ -1,0 +1,12 @@
+color = ''
+project-name = 'default'
+[default]
+account_id = 'acct_1QxrdiByXeQEI2wd'
+device_name = 'ip0af5dea0.int.uvm.edu'
+live_mode_api_key = 'rk_live_***********************************************************************************************cPzd'
+live_mode_key_expires_at = '2025-05-30'
+live_mode_pub_key = 'pk_live_51QxrdiByXeQEI2wdYBX0mzWG1y7wSaVo5m2s9U5umr4fqGhWp3F0gtoy6LKtSRSbiRxB4AOPcPN8MXxs5QCLIaG500MaKgFAkT'
+test_mode_api_key = 'rk_test_51QxrdiByXeQEI2wdYGe7lm4ljBFpWT9D5gUb06oYI7rO5XPoxL4939cXz140LZ2N0ieKlJc2Z5bqqwSKJn78kRx2000nvpIPFh'
+test_mode_key_expires_at = '2025-05-30'
+test_mode_pub_key = 'pk_test_51QxrdiByXeQEI2wdsVeNQ4AjU1RV1bmqN8bx7tvG4lLCcGrsqzfqtfe8mRxsZBSCkhWho3gSIhcd94qxoyyPdVGI00PeFCsq8t'
+
