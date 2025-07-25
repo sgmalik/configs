@@ -81,14 +81,16 @@ return {
       { "<leader>w>", "<C-W>>", desc = "Increase Width" },
       { "<leader>w<", "<C-W><", desc = "Decrease Width" },
       
-      -- Git operations
+      -- Update your git group in which-key config
       { "<leader>g", group = "Git" },
-      { "<leader>gs", "<cmd>Git<cr>", desc = "Git Status" },
-      { "<leader>ga", "<cmd>Git add .<cr>", desc = "Git Add All" },
-      { "<leader>gc", "<cmd>Git commit<cr>", desc = "Git Commit" },
-      { "<leader>gp", "<cmd>Git push<cr>", desc = "Git Push" },
-      { "<leader>gl", "<cmd>Git log<cr>", desc = "Git Log" },
-      { "<leader>gd", "<cmd>Git diff<cr>", desc = "Git Diff" },
+      { "<leader>gg", "<cmd>LazyGit<cr>", desc = "LazyGit" },
+      { "<leader>gs", "<cmd>terminal git status<cr>", desc = "Git Status" },
+      { "<leader>ga", "<cmd>terminal git add .<cr>", desc = "Git Add All" },
+      { "<leader>gc", "<cmd>terminal git commit<cr>", desc = "Git Commit" },
+      { "<leader>gp", "<cmd>terminal git push<cr>", desc = "Git Push" },
+      { "<leader>gl", "<cmd>terminal git log<cr>", desc = "Git Log" },
+      { "<leader>gd", "<cmd>terminal git diff<cr>", desc = "Git Diff" },
+      { "<leader>gf", "<cmd>LazyGitFilterCurrentFile<cr>", desc = "LazyGit Current File" },
       
       -- Search operations
       { "<leader>s", group = "Search" },
