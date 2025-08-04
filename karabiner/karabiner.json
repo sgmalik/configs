@@ -189,7 +189,7 @@
                 },
                 "to": [
                   {
-                    "shell_command": "/opt/homebrew/bin/yabai -m display --focus next"
+                    "shell_command": "/opt/homebrew/bin/yabai -m display --focus next; /opt/homebrew/bin/yabai -m window --focus next || /opt/homebrew/bin/yabai -m window --focus first"
                   }
                 ],
                 "type": "basic"
@@ -207,7 +207,7 @@
                 },
                 "to": [
                   {
-                    "shell_command": "/opt/homebrew/bin/yabai -m display --focus prev"
+                    "shell_command": "/opt/homebrew/bin/yabai -m display --focus prev; /opt/homebrew/bin/yabai -m window --focus next || /opt/homebrew/bin/yabai -m window --focus first"
                   }
                 ],
                 "type": "basic"
@@ -529,7 +529,13 @@
                 "from": {
                   "key_code": "left_command"
                 },
-                "to": [
+                "to_if_alone": [
+                  {
+                    "key_code": "b",
+                    "modifiers": ["left_control"]
+                  }
+                ],
+                "to_if_held_down": [
                   {
                     "key_code": "left_command",
                     "modifiers": [
