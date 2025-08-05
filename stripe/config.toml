@@ -1,12 +1,13 @@
 color = ''
 project-name = 'default'
-[default]
-account_id = 'acct_1QxrdiByXeQEI2wd'
-device_name = 'ip0af5dea0.int.uvm.edu'
-live_mode_api_key = 'rk_live_***********************************************************************************************cPzd'
-live_mode_key_expires_at = '2025-05-30'
-live_mode_pub_key = 'pk_live_51QxrdiByXeQEI2wdYBX0mzWG1y7wSaVo5m2s9U5umr4fqGhWp3F0gtoy6LKtSRSbiRxB4AOPcPN8MXxs5QCLIaG500MaKgFAkT'
-test_mode_api_key = 'rk_test_51QxrdiByXeQEI2wdYGe7lm4ljBFpWT9D5gUb06oYI7rO5XPoxL4939cXz140LZ2N0ieKlJc2Z5bqqwSKJn78kRx2000nvpIPFh'
-test_mode_key_expires_at = '2025-05-30'
-test_mode_pub_key = 'pk_test_51QxrdiByXeQEI2wdsVeNQ4AjU1RV1bmqN8bx7tvG4lLCcGrsqzfqtfe8mRxsZBSCkhWho3gSIhcd94qxoyyPdVGI00PeFCsq8t'
 
+[default]
+account_id = 'acct_1REkYiKN1hF5nTup'
+device_name = 'MacBook-Pro-232'
+display_name = 'Campus Storage Solutions'
+live_mode_api_key = 'rk_live_***********************************************************************************************LSUd'
+live_mode_key_expires_at = '2025-09-16'
+live_mode_pub_key = 'pk_live_51REkYiKN1hF5nTupL9yH4vCT3dg051djMt6P2aP3PDAa52X7qo8bgiJ0tbyT3l7D6BS7TyKjX55102T7CCvjdIci00cNSWlMk5'
+test_mode_api_key = 'sk_test_51REkYiKN1hF5nTupXsteeMioWf4Od3aiZBkwz9hVqppicn0Wm2cB4Sah0r9h2LdcUQ6FZz25onABWcJUX5h8Rb4Z00o1qQOX4J'
+test_mode_key_expires_at = '2025-09-16'
+test_mode_pub_key = 'pk_test_51REkYiKN1hF5nTup9hhnrxpdy1rfbnCjkdkCoTfSPy4G1a8UCcPXPib5Us2KB8R15x41Ogyz9nLYvN9qqS8g632R00461J7S5W'

@@ -40,20 +40,18 @@ return {
       { "<leader>ci", vim.lsp.buf.implementation, desc = "Go to Implementation" },
       { "<leader>ct", vim.lsp.buf.type_definition, desc = "Type Definition" },
       { "<leader>cs", vim.lsp.buf.signature_help, desc = "Signature Help" },
+      { "<leader>cp", "<cmd>MarkdownPreviewToggle<cr>", desc = "Markdown Preview" },
 
       -- Buffer management
       { "<leader>b", group = "Buffer" },
       { "<leader>bd", ":bdelete<cr>", desc = "Delete Buffer" },
       { "<leader>bD", ":bdelete!<cr>", desc = "Delete Buffer (Force)" },
-      { "<leader>bn", ":bnext<cr>", desc = "Next Buffer" },
+      { "<leader>bb", ":bnext<cr>", desc = "Next Buffer" },
       { "<leader>bp", ":bprevious<cr>", desc = "Previous Buffer" },
       { "<leader>bf", ":bfirst<cr>", desc = "First Buffer" },
       { "<leader>bl", ":blast<cr>", desc = "Last Buffer" },
       { "<leader>bo", ":%bdelete|edit#|bdelete#<cr>", desc = "Close Other Buffers" },
       { "<leader>ba", ":buffers<cr>", desc = "List All Buffers" },
-      { "<leader>bs", ":w<cr>", desc = "Save Buffer" },
-      { "<leader>bS", ":wa<cr>", desc = "Save All Buffers" },
-      { "<leader>br", ":e!<cr>", desc = "Reload Buffer" },
       { "<leader>by", ":%y+<cr>", desc = "Yank Entire Buffer" },
       
       -- Window management  

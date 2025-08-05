@@ -53,11 +53,7 @@
                 "from": {
                   "key_code": "m",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -90,11 +86,7 @@
                 "from": {
                   "key_code": "left_arrow",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -108,11 +100,7 @@
                 "from": {
                   "key_code": "right_arrow",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -126,11 +114,7 @@
                 "from": {
                   "key_code": "up_arrow",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -144,11 +128,7 @@
                 "from": {
                   "key_code": "down_arrow",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -162,11 +142,7 @@
                 "from": {
                   "key_code": "s",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -180,11 +156,7 @@
                 "from": {
                   "key_code": "n",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -198,11 +170,7 @@
                 "from": {
                   "key_code": "b",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -216,11 +184,7 @@
                 "from": {
                   "key_code": "v",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -234,11 +198,7 @@
                 "from": {
                   "key_code": "c",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -253,11 +213,7 @@
                 "from": {
                   "key_code": "q",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -270,11 +226,7 @@
                 "from": {
                   "key_code": "j",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -288,11 +240,7 @@
                 "from": {
                   "key_code": "k",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -306,11 +254,7 @@
                 "from": {
                   "key_code": "h",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -324,11 +268,7 @@
                 "from": {
                   "key_code": "l",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -380,11 +320,7 @@
                 "from": {
                   "key_code": "f",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -399,11 +335,7 @@
                 "from": {
                   "key_code": "z",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -454,11 +386,7 @@
                 "from": {
                   "key_code": "w",
                   "modifiers": {
-                    "mandatory": [
-                      "left_command",
-                      "left_control",
-                      "left_option"
-                    ]
+                    "mandatory": ["left_command", "left_control", "left_option"]
                   }
                 },
                 "to": [
@@ -535,13 +463,10 @@
                     "modifiers": ["left_control"]
                   }
                 ],
-                "to_if_held_down": [
+                "to": [
                   {
                     "key_code": "left_command",
-                    "modifiers": [
-                      "left_control",
-                      "left_option"
-                    ]
+                    "modifiers": ["left_control", "left_option"]
                   }
                 ],
                 "type": "basic"

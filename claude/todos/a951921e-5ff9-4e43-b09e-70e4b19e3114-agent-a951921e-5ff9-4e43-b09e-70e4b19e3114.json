@@ -1,0 +1,50 @@
+[
+  {
+    "content": "Update backend to create Checkout Sessions instead of Payment Intents",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Replace Elements with CheckoutProvider in CheckoutForm.tsx",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Refactor OrderSummary component to use useCheckout hook",
+    "status": "completed",
+    "priority": "medium",
+    "id": "3"
+  },
+  {
+    "content": "Update DiscountCode component to use applyPromotionCode method",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  },
+  {
+    "content": "Replace payment confirmation logic to use confirm() method",
+    "status": "completed",
+    "priority": "high",
+    "id": "5"
+  },
+  {
+    "content": "Remove unused Payment Intent API routes",
+    "status": "completed",
+    "priority": "low",
+    "id": "6"
+  },
+  {
+    "content": "Update return page logic for Checkout Sessions",
+    "status": "completed",
+    "priority": "medium",
+    "id": "7"
+  },
+  {
+    "content": "Test the complete checkout flow",
+    "status": "completed",
+    "priority": "high",
+    "id": "8"
+  }
+]

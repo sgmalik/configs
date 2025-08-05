@@ -1,0 +1,26 @@
+[
+  {
+    "content": "Create discount code validation API endpoint",
+    "status": "completed",
+    "priority": "high",
+    "id": "1"
+  },
+  {
+    "content": "Update checkout-session handler to use Stripe promotion codes",
+    "status": "completed",
+    "priority": "high",
+    "id": "2"
+  },
+  {
+    "content": "Update frontend to integrate with discount validation API",
+    "status": "completed",
+    "priority": "high",
+    "id": "3"
+  },
+  {
+    "content": "Update checkout flow to pass discount through to payment creation",
+    "status": "completed",
+    "priority": "medium",
+    "id": "4"
+  }
+]
