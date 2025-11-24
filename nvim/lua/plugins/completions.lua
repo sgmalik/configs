@@ -1,15 +1,21 @@
 return {
   {
-    "hrsh7th/cmp-nvim-lsp"
+    "hrsh7th/cmp-nvim-lsp",
   },
   {
-    "hrsh7th/cmp-buffer"
+    "hrsh7th/cmp-buffer",
+  },
+  {
+    "hrsh7th/cmp-path", --Enables path completion
+  },
+  {
+    "hrsh7th/cmp-cmdline", --Enables completion in command mode
   },
   {
     "L3MON4D3/LuaSnip",
     dependencies = {
       "saadparwaiz1/cmp_luasnip",
-      "rafamadriz/friendly-snippets"
+      "rafamadriz/friendly-snippets",
     },
   },
   {
@@ -19,11 +25,11 @@ return {
       local luasnip = require("luasnip")
 
       require("luasnip.loaders.from_vscode").lazy_load()
-      
+
       cmp.setup({
         snippet = {
           expand = function(args)
-            luasnip.lsp_expand(args.body) -- Only luasnip
+            luasnip.lsp_expand(args.body)
           end,
         },
         window = {
@@ -38,10 +44,28 @@ return {
           ["<CR>"] = cmp.mapping.confirm({ select = true }),
         }),
         sources = cmp.config.sources({
-          { name = "nvim_lsp" },  -- Uncommented for LSP completions
-          { name = "luasnip" },   -- For luasnip users
+          { name = "nvim_lsp" },
+          { name = "luasnip" },
+          { name = "path" },
         }, {
           { name = "buffer" },
+        }),
+      })
+
+      --cmdline completion
+      cmp.setup.cmdline({ "/", "?" }, {
+        mapping = cmp.mapping.preset.cmdline(),
+        sources = {
+          { name = "buffer" },
+        },
+      })
+
+      cmp.setup.cmdline(":", {
+        mapping = cmp.mapping.preset.cmdline(),
+        sources = cmp.config.sources({
+          { name = "path" },
+        }, {
+          { name = "cmdline" },
         }),
       })
     end,
