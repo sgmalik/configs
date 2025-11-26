@@ -39,11 +39,26 @@ return {
     "neovim/nvim-lspconfig",
     config = function()
       local lspconfig = require("lspconfig")
+      local configs = require("lspconfig.configs")
+      local util = require("lspconfig.util")
       local capabilities = require("cmp_nvim_lsp").default_capabilities()
 
-      -- Setup LSPs
+      -- Register pyrefly manually if needed
+      if not configs.pyrefly then
+        configs.pyrefly = {
+          default_config = {
+            cmd = { "pyrefly", "lsp" },
+            filetypes = { "python" },
+            root_dir = util.root_pattern("pyproject.toml", ".git"),
+            settings = {},
+          },
+        }
+      end
+
+      -- Lua
       lspconfig.lua_ls.setup({ capabilities = capabilities })
 
+      -- Python using pyrefly
       lspconfig.pyrefly.setup({
         capabilities = capabilities,
         settings = {
@@ -56,12 +71,14 @@ return {
         },
       })
 
+      -- Web/JS/TS
       lspconfig.vtsls.setup({ capabilities = capabilities })
       lspconfig.html.setup({ capabilities = capabilities })
       lspconfig.cssls.setup({ capabilities = capabilities })
       lspconfig.jsonls.setup({ capabilities = capabilities })
       lspconfig.eslint.setup({ capabilities = capabilities })
 
+      -- Go
       lspconfig.gopls.setup({
         capabilities = capabilities,
         settings = {
@@ -75,11 +92,13 @@ return {
         },
       })
 
+      -- YAML / SQL / Docker / Markdown
       lspconfig.yamlls.setup({ capabilities = capabilities })
       lspconfig.sqlls.setup({ capabilities = capabilities })
       lspconfig.dockerls.setup({ capabilities = capabilities })
       lspconfig.marksman.setup({ capabilities = capabilities })
 
+      -- Typst
       lspconfig.tinymist.setup({
         capabilities = capabilities,
         settings = {
@@ -89,8 +108,10 @@ return {
         filetypes = { "typst" },
       })
 
+      -- Bash
       lspconfig.bashls.setup({ capabilities = capabilities })
 
+      -- Diagnostics UI
       vim.diagnostic.config({
         virtual_text = true,
         signs = true,

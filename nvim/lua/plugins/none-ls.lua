@@ -6,30 +6,33 @@ return {
 
       null_ls.setup({
         sources = {
-          --Lua
+          -- Lua
           null_ls.builtins.formatting.stylua,
 
-          --Python
+          -- Python (formatter only — diagnostics via LSP)
           null_ls.builtins.formatting.black.with({ extra_args = { "--fast" } }),
-          null_ls.builtins.diagnostics.ruff,  -- lightweight Python linter
 
-          --Ruby
-          null_ls.builtins.formatting.rubocop,
-          null_ls.builtins.diagnostics.rubocop,
-
-          --JavaScript / TypeScript / React
+          -- JS/TS/React formatting (diagnostics via eslint LSP)
           null_ls.builtins.formatting.prettier.with({
-            filetypes = { "javascript", "javascriptreact", "typescript", "typescriptreact", "json", "css", "html", "yaml", "markdown" },
+            filetypes = {
+              "javascript",
+              "javascriptreact",
+              "typescript",
+              "typescriptreact",
+              "json",
+              "html",
+              "css",
+              "yaml",
+              "markdown",
+            },
           }),
-          null_ls.builtins.diagnostics.eslint_d,  -- faster eslint
 
-          --Go
+          -- Go
           null_ls.builtins.formatting.gofmt,
           null_ls.builtins.formatting.goimports,
         },
       })
 
-      -- Keymap for formatting
       vim.keymap.set("n", "<leader>cf", function()
         vim.lsp.buf.format({ async = true })
       end, { desc = "Format current buffer" })
