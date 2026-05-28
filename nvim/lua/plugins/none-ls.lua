@@ -23,9 +23,11 @@ return {
               "html",
               "css",
               "yaml",
-              "markdown",
             },
           }),
+
+          -- Markdown
+          null_ls.builtins.formatting.markdownlint,
 
           -- Go
           null_ls.builtins.formatting.gofmt,
