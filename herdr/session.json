@@ -1,0 +1,489 @@
+{
+  "version": 3,
+  "workspaces": [
+    {
+      "id": "w1",
+      "custom_name": "boar-book",
+      "identity_cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+      "public_pane_numbers": {
+        "1": 1,
+        "17": 5
+      },
+      "next_public_pane_number": 6,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 3,
+      "tabs": [
+        {
+          "custom_name": "agent",
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.70000005,
+              "first": {
+                "Pane": 1
+              },
+              "second": {
+                "Pane": 17
+              }
+            }
+          },
+          "panes": {
+            "17": {
+              "cwd": "/Users/suryamalik/Desktop/projects/learning-path/boar-notes"
+            },
+            "1": {
+              "cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "1924679d-b592-4532-86c1-faf4af2a12ae"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 1,
+          "root_pane": 1
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w3",
+      "custom_name": "cli-snippets",
+      "identity_cwd": "/Users/suryamalik/Desktop/projects/cli-snippets-course",
+      "public_pane_numbers": {
+        "10": 3,
+        "7": 2,
+        "12": 5,
+        "11": 4
+      },
+      "next_public_pane_number": 6,
+      "public_tab_numbers": [
+        2,
+        3
+      ],
+      "next_public_tab_number": 4,
+      "tabs": [
+        {
+          "custom_name": "agent",
+          "layout": {
+            "Pane": 7
+          },
+          "panes": {
+            "7": {
+              "cwd": "/Users/suryamalik/Desktop/projects/cli-snippets-course",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "ef0fa8f8-1f9f-40e3-b25a-1c5318a5f408"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 7,
+          "root_pane": 7
+        },
+        {
+          "custom_name": "shell",
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Split": {
+                  "direction": "Vertical",
+                  "ratio": 0.5,
+                  "first": {
+                    "Pane": 10
+                  },
+                  "second": {
+                    "Pane": 12
+                  }
+                }
+              },
+              "second": {
+                "Pane": 11
+              }
+            }
+          },
+          "panes": {
+            "12": {
+              "cwd": "/Users/suryamalik/Desktop/projects/cli-snippets"
+            },
+            "11": {
+              "cwd": "/Users/suryamalik/Desktop/projects/cli-snippets"
+            },
+            "10": {
+              "cwd": "/Users/suryamalik/Desktop/projects/cli-snippets"
+            }
+          },
+          "zoomed": false,
+          "focused": 10,
+          "root_pane": 10
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w4",
+      "custom_name": "finances",
+      "identity_cwd": "/Users/suryamalik/Desktop/projects",
+      "public_pane_numbers": {
+        "9": 2,
+        "8": 1
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": "agent",
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Pane": 8
+              },
+              "second": {
+                "Pane": 9
+              }
+            }
+          },
+          "panes": {
+            "9": {
+              "cwd": "/Users/suryamalik/Desktop/projects/finance-tui"
+            },
+            "8": {
+              "cwd": "/Users/suryamalik/Desktop/projects",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "199f8e45-7da9-483d-96bd-bb2d71776357"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 8,
+          "root_pane": 8
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w5",
+      "custom_name": "pi-config",
+      "identity_cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+      "public_pane_numbers": {
+        "13": 1,
+        "20": 3,
+        "14": 2
+      },
+      "next_public_pane_number": 4,
+      "public_tab_numbers": [
+        1,
+        2
+      ],
+      "next_public_tab_number": 3,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Pane": 13
+              },
+              "second": {
+                "Pane": 14
+              }
+            }
+          },
+          "panes": {
+            "14": {
+              "cwd": "/Users/suryamalik/.pi"
+            },
+            "13": {
+              "cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "85a20129-3402-452a-8156-2709e271ac51"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 14,
+          "root_pane": 13
+        },
+        {
+          "custom_name": "sarge",
+          "layout": {
+            "Pane": 20
+          },
+          "panes": {
+            "20": {
+              "cwd": "/Users/suryamalik/.config/sarge"
+            }
+          },
+          "zoomed": false,
+          "focused": 20,
+          "root_pane": 20
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w6",
+      "custom_name": "herdr-config",
+      "identity_cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+      "public_pane_numbers": {
+        "15": 1,
+        "16": 2
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Pane": 15
+              },
+              "second": {
+                "Pane": 16
+              }
+            }
+          },
+          "panes": {
+            "15": {
+              "cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "51f5be3d-ebe3-4e88-9ebd-46abaafc967c"
+              }
+            },
+            "16": {
+              "cwd": "/Users/suryamalik/.config"
+            }
+          },
+          "zoomed": false,
+          "focused": 16,
+          "root_pane": 15
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w7",
+      "custom_name": "blend-prep",
+      "identity_cwd": "/Users/suryamalik/Desktop/UVM/projects/markdown-notes/resume-versions",
+      "public_pane_numbers": {
+        "19": 2,
+        "18": 1
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Pane": 18
+              },
+              "second": {
+                "Pane": 19
+              }
+            }
+          },
+          "panes": {
+            "19": {
+              "cwd": "/Users/suryamalik/Desktop/UVM/projects/markdown-notes/resume-versions",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "280c4dad-1a7e-463b-91d7-06e01d93d6cd"
+              }
+            },
+            "18": {
+              "cwd": "/Users/suryamalik/Desktop/UVM/projects/markdown-notes/resume-versions",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "583b350a-498a-4e60-88ef-cad2d1e2da7f"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 18,
+          "root_pane": 18
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w8",
+      "custom_name": null,
+      "identity_cwd": "/Users/suryamalik/Desktop/projects/love-page",
+      "public_pane_numbers": {
+        "21": 1,
+        "22": 2
+      },
+      "next_public_pane_number": 3,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Pane": 21
+              },
+              "second": {
+                "Pane": 22
+              }
+            }
+          },
+          "panes": {
+            "22": {
+              "cwd": "/Users/suryamalik/Desktop/projects",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "0a382010-a485-45d4-beac-07b370e76391"
+              }
+            },
+            "21": {
+              "cwd": "/Users/suryamalik/Desktop/projects/love-page"
+            }
+          },
+          "zoomed": false,
+          "focused": 22,
+          "root_pane": 21
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "w9",
+      "custom_name": "srl",
+      "identity_cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+      "public_pane_numbers": {
+        "26": 4,
+        "23": 1
+      },
+      "next_public_pane_number": 5,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 4,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Split": {
+              "direction": "Horizontal",
+              "ratio": 0.5,
+              "first": {
+                "Pane": 23
+              },
+              "second": {
+                "Pane": 26
+              }
+            }
+          },
+          "panes": {
+            "26": {
+              "cwd": "/Users/suryamalik/Desktop/projects/learning-path"
+            },
+            "23": {
+              "cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "7024461b-64a4-49b3-86f6-4a8ca528f995"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 23,
+          "root_pane": 23
+        }
+      ],
+      "active_tab": 0
+    },
+    {
+      "id": "wA",
+      "custom_name": null,
+      "identity_cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+      "public_pane_numbers": {
+        "27": 1
+      },
+      "next_public_pane_number": 2,
+      "public_tab_numbers": [
+        1
+      ],
+      "next_public_tab_number": 2,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 27
+          },
+          "panes": {
+            "27": {
+              "cwd": "/Users/suryamalik/Desktop/projects/learning-path",
+              "agent_session": {
+                "source": "herdr:claude",
+                "agent": "claude",
+                "kind": "id",
+                "value": "6d0a5d45-64a6-40e4-b107-5797b6f23f52"
+              }
+            }
+          },
+          "zoomed": false,
+          "focused": 27,
+          "root_pane": 27
+        }
+      ],
+      "active_tab": 0
+    }
+  ],
+  "active": 4,
+  "selected": 4,
+  "sidebar_width": null,
+  "sidebar_section_split": null,
+  "collapsed_space_keys": []
+}
